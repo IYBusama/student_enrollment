@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Course Enrollment System</title>
+
+    <!-- Bootstrap CDN -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+        <span class="navbar-brand mb-0 h1">
+            Student Course Enrollment System
+        </span>
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <div class="row">
+
+        <!-- Students -->
+        <div class="col-md-4 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Students</h5>
+                    <a href="students/add.php" class="btn btn-primary mb-2">Add Student</a>
+                    <a href="students/list.php" class="btn btn-secondary">View Students</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Teachers -->
+        <div class="col-md-4 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Teachers</h5>
+                    <a href="teachers/add.php" class="btn btn-primary mb-2">Add Teacher</a>
+                    <a href="teachers/list.php" class="btn btn-secondary">View Teachers</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Courses -->
+        <div class="col-md-4 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Courses</h5>
+                    <a href="courses/add.php" class="btn btn-primary mb-2">Add Course</a>
+                    <a href="courses/list.php" class="btn btn-secondary">View Courses</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Enrollment -->
+        <div class="col-md-6 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Enroll Student</h5>
+                    <a href="enroll.php" class="btn btn-success">Enroll Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Report -->
+        <div class="col-md-6 mb-3">
+            <div class="card text-center">
+                <div class="card-body">
+                    <h5 class="card-title">Reports</h5>
+                    <a href="report.php" class="btn btn-info">View Enrollment Report</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
